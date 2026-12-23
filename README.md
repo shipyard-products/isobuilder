@@ -49,3 +49,9 @@ and Fedora/Rocky Live desktop acceptance remain follow-up work. Cloud images
 require a matching virt-builder template in the configured catalog; template
 availability is not guaranteed. OCI builds without component packages provide
 only the baseline desktop scaffold, not the full AI Desktop shell.
+
+## License
+
+`LicenseRef-MITNC-1.0`
+
+- Supplemental addendum: [LICENSE-MITNC-1.0](LICENSE-MITNC-1.0) (NO CLAUDE License / `MITNC-1.0`, referencing <https://github.com/the-shop/mitnc>; applies to Shipyard Products original works and modifications only while preserving upstream/third-party notices).
